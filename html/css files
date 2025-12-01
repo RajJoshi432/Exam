@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Beginner Bikers Workshop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Glegoo:wght@400;700&display=swap">
+</head>
+<body>
+    <header>
+        <div class="leftSection">
+            <a href="#">Homepage</a>
+            <a href="#">Workshop</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="rightSection">
+            <p>Follow us on:</p>
+            <img src="fb-icon.png">
+            <img src="insta-icon.png">
+            <img src="linked-icon.png" alt="">
+        </div>
+    </header>
+
+    <main>
+        <div class="upperContent">
+            <h1>Welcome to Beginner Bikers Workshop</h1>
+            <hr color="black">
+            <p>Here you will find basic instruction on how to properly take care of your bike</p>
+        </div>
+
+        <p>>> Instruction on Oil Change</p>
+
+        <div class="mainContent">
+            <div class="leftMain">
+                <img src="oil-change.jpg" alt="Error Loading Image">
+                <div class="mainTexts">
+                    <p>Tools & Materials Needed</p>
+                    <ol>
+                        <li>New motor oil (check viscosity)</li>
+                        <li>New oil filter (if replacing)</li>
+                        <li>Wrenches (socket to fit the drain plug)</li>
+                        <li>Oil drain pan and Funnel</li>
+                        <li>Shop rags or paper towels</li>
+                        <li>Gloves (disposable or mechanic's)</li>
+                        <li>New crush washer/gasket for the drain plug</li>
+                    </ol>
+                </div>
+            </div>
+
+
+            <div class="rightMain">
+                <p>Stepwise Instructions:</p>
+                <ul>
+                    <li><b>STEP 1: </b>Warm up the Engine</li>
+                    <hr>
+                    <li><b>STEP 2: </b>Park in a Flat Stable Surface and Prepare</li>
+                    <hr>
+                    <li><b>STEP 3: </b>Place the Oil Drain Pan below the drain plug</li>
+                    <hr>
+                    <li><b>STEP 4: </b>Remove the drain plug using the correct Wrench Size, Be prepared for oil to start flowing immediately</li>
+                    <hr>
+                    <li><b>STEP 5: </b>Let the oil drain, May take several minutes</li>
+                    <hr>
+                    <li><b>STEP 6 (optional): </b>Replace the Oil Filter</li>
+                    <hr>
+                    <li><b>STEP 7:</b>Reinstall drain plug</li>
+                    <hr>
+                    <li><b>STEP 8: </b>Add new oil</li>
+                    <hr>
+                    <li><b>STEP 9:</b>Check oil level</li>
+                    <hr>
+                    <li><b>STEP 10:</b>Clean up</li>
+                    <hr>
+                </ul>
+
+            </div>
+        </div>
+    </main>
+
+
+
+    <footer>
+        <h1>Subscribe to receive instructions</h1>
+        <form>
+            <p>Your Name</p>
+            <input type="text">
+            <p>Your Email</p>
+            <input type="text">
+            <input type="submit" value="SUBSCRIBE">
+        </form>
+        <hr color="white">
+        <h1>© 2025 WAT TBC - PS. All Rights Reserved.</h1>
+    </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Glegoo:wght@400;700&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+header{
+    padding: 0.25rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: blue;
+    color: white;
+}
+
+
+.rightSection{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 0.3rem;
+}
+.rightSection img{
+    max-width: 40px;
+    height: auto;
+    border-radius: 50%;
+
+}
+
+.leftSection{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.3rem;
+}
+
+.leftSection a{
+    text-decoration: none;
+    font-size: 1.28rem;
+    color: white;
+}
+.leftSection a:hover{
+    border: green color 5px
+}
+
+footer{
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0.85rem;
+    gap: 0.65rem;
+    padding: 0.65rem 0.4rem;
+    background-color: rgb(145, 145, 255);
+}
+footer hr{
+    width: 100%;
+}
+footer form{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem;
+    gap: 0.75rem;
+}
+
+main{
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+.upperContent{
+    padding: 0.75rem;
+    background-color: aquamarine;
+    border-radius: 0.7rem;
+    padding: 0.45rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    background-color: lightgray;
+}
+
+.mainContent{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+.leftMain{
+    display: flex;
+    flex-direction: column;
+    background-color: lightblue;
+    border-radius: 0.75rem;
+    flex: 1;
+}
+
+.leftMain img{
+    width: 100%;
+    height: 100px;
+}
+.mainTexts
+{
+    padding: 0.95rem 0.65rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+ol{
+    display: flex;
+    list-style-type: lower-roman;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-left: 1.45rem;
+}
+
+
+.rightMain{
+    display: flex;
+    border-radius: 0.75rem;
+    flex-direction: column;
+    gap: 1.5rem;
+    flex: 2;
+    padding: 0.45rem;
+    background-color: lightpink;
+    scroll-behavior: smooth;
+    height: 75vh;
+}
+
+.rightMain ul{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    list-style-type: circle;
+}
+
